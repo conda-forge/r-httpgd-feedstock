@@ -3,7 +3,7 @@
 
 package:
   name: r-httpgd
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2e638a55b0c04a402b2036cb60869eae6e3b153a7ce18bff546caa0a3cd43d8e
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
