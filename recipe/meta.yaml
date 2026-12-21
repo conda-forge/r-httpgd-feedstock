@@ -1,18 +1,18 @@
-{% set version = "2.1.4" %}
+{% set version = "3.0.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-httpgd
-  version: '{{ version|replace("-", "_") }}'
+  version: {{ version|replace("-", "_") }}
 
 source:
   url:
     - {{ cran_mirror }}/src/contrib/httpgd_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/httpgd/httpgd_{{ version }}.tar.gz
-  sha256: 2e638a55b0c04a402b2036cb60869eae6e3b153a7ce18bff546caa0a3cd43d8e
+  sha256: 4afcd543e329b6f7c3612f7f803b31fa808dfbe9a2a15f27665c76e6e8d491d0
 
 build:
-  number: 1
+  number: 0
   rpaths:
     - lib/R/lib/
     - lib/
